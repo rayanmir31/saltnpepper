@@ -1,0 +1,274 @@
+*{
+    margin: 0px;
+}
+header{
+    display: flex;
+    width: 100%;
+    background-color: black;}
+#logo{
+    width: 150px;
+}
+.nav1{
+    width: 50%;
+}
+.nav2{
+    display: flex;
+    justify-content: space-evenly;
+    width: 30%;
+}
+.option{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    margin-top: 30px;
+
+}
+#option2{
+       border:1px solid white ;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    height: 50px;
+    width: 140px;
+      font-size: 15px;
+      margin-top: 10px;
+
+
+}
+#option3{
+    border: 2px solid rgb(203, 4, 4);
+     background-color: rgb(203, 4, 4);
+    color: white;
+    border-radius: 20px;
+    height: 50px;
+    font-size: 15px;
+    margin-top: 10px;
+   
+}
+.cont1{
+    width: 100%;
+    background-color: black;
+}
+#ad{
+    width: 100%;
+
+}
+#heading1{
+    width: 450px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   
+    color: white;
+}
+.box{
+    background-color: black;
+}
+#p1{
+    color: gray;
+}
+#sandp{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ font-size: 35px;
+}
+.box2-1{
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+.brandimg{
+    background-color: white;
+    height: 110px;
+}
+.box2-2{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+.order{
+    width: 150px;
+    font-size: 16px;
+    height: 40px;
+    color: white;
+    background-color: black;
+    border-radius: 30px;
+    border: 1px solid rgb(87, 87, 87);
+}
+.box3{
+    width: 100%;
+    background-image: url(./images/s.webp);
+    background-repeat: no-repeat;
+    background-color: rgb(30, 29, 29);
+    
+}
+#heading2{
+    color: white;
+    font-size: 45px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+#heading2-1{
+    color: white;
+    font-size: 45px;
+    margin-top: 15px;
+}
+#p2{
+    color: rgb(203,196, 196);
+      margin-top: 15px;
+}
+.sideimg{
+  
+  padding-left: 50%;
+
+}
+#isl{
+    letter-spacing: 2px;
+    color: red;
+    font-size: 25px;
+    
+    
+   
+}
+.heading3{
+color: white;
+font-size: 30px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    
+}
+#address{
+    color: white;
+    font-size: 15px;
+   
+    
+}
+#phoneno{
+     color: white;
+    font-size: 15px
+
+}
+#butt{
+     border:1px solid white ;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    height: 50px;
+    width: 140px;
+      font-size: 15px;
+      margin-top: 10px;
+
+
+}.imgtext{
+    position: relative;
+    bottom: 180px;
+    padding-left: 15px;
+    
+}
+.imgtext2{
+     padding-left: 60%;
+     position: relative;
+     bottom: 270px;
+}
+.sideimg2{
+    padding: 15px;
+}
+.sideimg3{
+    padding-left: 50%;
+}
+.imgtext3{
+    position: relative;
+     bottom: 270px;
+     padding: 30px;
+}
+.cont4{
+  width: 100%;
+    background-color: black;   
+    color: white;
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.box4-1{
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+.newimg{
+     background-color: white;
+   
+    width: 350px;
+}
+.head1{
+font-size: 20px;
+color: white;
+}
+#sar{
+    letter-spacing: 2px;
+    color: red;
+    font-size: 15px;
+}
+.address1{
+     font-size: 15px;
+}
+.phoneno1{
+     font-size: 15px;
+}
+.box4-2{
+    padding: 45px;
+    text-align: justify;
+}
+.box4-3{
+    padding: 500px;
+    text-align: justify;
+    position: relative;
+    bottom: 700px;
+}
+.head3{
+    color: white;
+    text-align: justify;
+    font-size: 30px;
+      padding-left: 58%;
+     position: relative;
+     top: 270px;
+}
+#gujra{
+    width: 700px;
+    
+}
+#para{
+     color: white;
+    text-align: justify;
+    font-size: 15px;
+      padding-left: 58%;
+     position: relative;
+     top: 270px;
+}#gj{
+    letter-spacing: 2px;
+    color: red;
+     padding-left: 58%;
+     position: relative;
+     top: 270px;
+}
+.div1{
+    width: 100%;
+    background-color: black;
+}
+
+.location{
+    width: 1200px;
+    background-color: black;
+    justify-content: center;
+}
+#loco{
+    width: 100%;
+}
+.social{
+   width: 100%;
+    background-color: black;
+    justify-content: center;  
+}
+#socialimg{
+    width: 100%;
+}
